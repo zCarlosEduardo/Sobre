@@ -2,8 +2,7 @@
 
 **Desenvolvedor (TypeScript, Next.js, Node.js, React Native) | Arquitetura Web, Mobile & Automação com IA**
 
-📍 Goiânia, GO – Brasil (GMT-3) · Disponível para trabalho remoto  
-🌐 Portfólio: [ceduardo.com.br](https://ceduardo.com.br) · 💼 [LinkedIn](https://www.linkedin.com/in/zcarloseduardo/) · ✉️ [cseduardoalonso@gmail.com](mailto:cseduardoalonso@gmail.com)
+📍 Goiânia, GO – Brasil (GMT-3) · Disponível para trabalho remoto
 
 ---
 
