@@ -1,42 +1,41 @@
 # Carlos Eduardo Alonso
 
-**AI Builder · Automação de Processos com IA · n8n · APIs · Next.js**
+**Desenvolvedor (TypeScript, Next.js, Node.js, React Native) | Arquitetura Web, Mobile & Automação com IA**
 
-Goiânia, GO · Disponível para remoto
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zcarloseduardo/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-000000?style=flat&logo=vercel&logoColor=white)](https://ceduardo.com.br)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:cseduardoalonso@gmail.com)
+📍 Goiânia, GO – Brasil (GMT-3) · Disponível para trabalho remoto  
+🌐 Portfólio: [ceduardo.com.br](https://ceduardo.com.br) · 💼 [LinkedIn](https://www.linkedin.com/in/zcarloseduardo/) · ✉️ [cseduardoalonso@gmail.com](mailto:cseduardoalonso@gmail.com)
 
 ---
 
-## Sobre
+## Sobre mim
 
-Bacharel em Ciência da Computação e estudante de Análise e Desenvolvimento de Sistemas. Uso IA para construir soluções de ponta a ponta para problemas reais de negócio: automações, ferramentas internas, bots e dashboards.
+Desenvolvedor com foco em aplicações web escaláveis, apps mobile multiplataforma, ferramentas internas e automação de processos com IA em produção.
 
-Atualmente sou Analista de Suporte e Desenvolvimento na **ARX Administradora**, onde automatizo processos internos e desenvolvo sistemas em produção.
+Minha base começou em suporte e infraestrutura (2023), o que moldou minha forma de programar: foco em estabilidade, rastreabilidade de dados, resolução de gargalos reais de negócio e código sustentável em produção. Hoje atuo como **Analista de Suporte e Desenvolvimento na ARX Administradora**, construindo sistemas internos, integrações via API e produtos próprios de ponta a ponta.
 
-## Destaques
+- 🎓 **Formação:** Bacharel em Ciência da Computação (2026) · Cursando Análise e Desenvolvimento de Sistemas (prev. dez/2028)
+- 🚀 **Foco atual:** Arquitetura (Next.js + NestJS + PostgreSQL), Mobile (React Native / Expo) e Engenharia de Automação com IA
 
-| Projeto | O que resolve | Resultado |
-| --- | --- | --- |
-| **Hub de Automações GLPI** | Valida chamados, identifica se já existe automação para o caso e executa o fluxo sem intervenção da equipe | +13h de trabalho manual economizadas · 1min53s por chamado · em produção |
-| **Bot de atendimento no WhatsApp** | Atendimento automatizado com fluxos no n8n, webhooks e integração via API | Do desenho do fluxo ao funcionamento |
-| **Automação de ERP (RPA)** | Robô que processa planilhas e alimenta o ERP | Elimina digitação manual |
-| **[Coin Sys](https://github.com/zCarlosEduardo/coin-sys)** | Sistema interno de gamificação com ranking, regras de pontuação e painel admin | Em produção na empresa |
+---
 
-> O Hub de Automações é uma ferramenta interna; o código não é público.
+## Stack Técnica
 
-## Outros projetos
+| Categoria | Tecnologias & Ferramentas |
+| :--- | :--- |
+| **Front-End & Mobile** | TypeScript, JavaScript (ES6+), React, Next.js, React Native, Expo, Tailwind CSS, NativeWind, TanStack Query, PWA / Service Workers |
+| **Back-End & APIs** | Node.js, NestJS, Express.js, Server Actions, REST APIs, Webhooks, SSE (Server-Sent Events), Zod, Better Auth |
+| **Banco de Dados & ORM** | PostgreSQL, Drizzle ORM, Prisma, Redis, Firebase / Firestore |
+| **Infra & DevOps** | Docker, Linux (Debian), Vercel, Git, GitHub |
+| **Automação & IA Aplicada** | Playwright, Puppeteer, Ollama (LLMs locais), n8n, Claude Code, Cursor, Engenharia de Prompts |
+| **Dados & Produto** | Power BI, DAX, Figma, Levantamento de Requisitos, SEO & Performance Web |
 
-- **[Black Ancore](https://github.com/zCarlosEduardo/black-ancore)** – landing page promocional (Next.js, TypeScript)
-- **[Velo](https://github.com/zCarlosEduardo/landing-page)** – landing page institucional para empresa de automação (Next.js, TypeScript)
-- **Await** – SaaS de gamificação corporativa multitenant (Next.js, PostgreSQL, Redis)
+---
 
-## Ferramentas
 
-**IA e automação:** Claude, ChatGPT, Gemini, Claude Code, Cursor, v0, Bolt, Lovable, n8n, Playwright
+## Contato
 
-**Desenvolvimento:** TypeScript, JavaScript, React, Next.js, Node.js, Go, PostgreSQL, Prisma, Redis
+Aberto a oportunidades como **Desenvolvedor *, **Engenheiro de Software** ou projetos que unam produto web/mobile e automação com IA.
 
-**Infra e dados:** Docker, Linux, Git, Vercel, Power BI, Figma
+- 🌐 **Portfólio completo:** [ceduardo.com.br](https://ceduardo.com.br)
+- 💼 **LinkedIn:** [linkedin.com/in/zcarloseduardo](https://www.linkedin.com/in/zcarloseduardo/)
+- ✉️ **E-mail:** [cseduardoalonso@gmail.com](mailto:cseduardoalonso@gmail.com)
